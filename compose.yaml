@@ -1,0 +1,7 @@
+﻿services:
+  paymentconsolidator:
+    image: paymentconsolidator
+    build:
+      context: .
+      dockerfile: PaymentConsolidator/Dockerfile
+

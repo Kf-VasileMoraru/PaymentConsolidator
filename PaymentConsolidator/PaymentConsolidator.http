@@ -1,0 +1,6 @@
+@PaymentConsolidator_HostAddress = http://localhost:5171
+
+GET {{PaymentConsolidator_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

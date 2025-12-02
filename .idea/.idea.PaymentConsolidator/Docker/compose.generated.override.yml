@@ -1,0 +1,21 @@
+# This is a generated file. Not intended for manual editing.
+services:
+  paymentconsolidator:
+    build:
+      context: "/mnt/c/MihaiProjects/PaymentConsolidator/PaymentConsolidator"
+      dockerfile: "PaymentConsolidator/Dockerfile"
+      target: "base"
+    command: []
+    entrypoint:
+    - "dotnet"
+    - "/app/bin/Debug/net9.0/PaymentConsolidator.dll"
+    environment:
+      ASPNETCORE_ENVIRONMENT: "Development"
+      DOTNET_USE_POLLING_FILE_WATCHER: "true"
+    image: "paymentconsolidator:dev"
+    ports: []
+    volumes:
+    - "/mnt/c/MihaiProjects/PaymentConsolidator/PaymentConsolidator/PaymentConsolidator:/app:rw"
+    - "/mnt/c/MihaiProjects/PaymentConsolidator/PaymentConsolidator:/src:rw"
+    - "/mnt/c/Users/test2/.nuget/packages:/home/app/.nuget/packages"
+    working_dir: "/app"
